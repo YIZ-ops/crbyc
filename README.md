@@ -12,9 +12,17 @@ https://github.com/miemieyanga/PandemicLLM/tree/main
 
 核心数据可视化大屏
 
+![1](pic/1.png)
+
 llm对话模块
 
+![2](pic/2.png)
+
 数据管理模块
+
+![3](pic/3.png)
+
+
 
 # Dataset
 
