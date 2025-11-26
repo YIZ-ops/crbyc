@@ -304,7 +304,7 @@ const DataManagement: React.FC = () => {
                  <div className="p-1.5 bg-teal-500/10 rounded border border-teal-500/20">
                      {getTabIcon(activeTab)}
                  </div>
-                 {editingId ? 'Edit Record' : 'Create New Record'}
+                 {editingId ? '编辑记录' : '添加新记录'}
               </h3>
               <button onClick={() => setIsModalOpen(false)} className="text-slate-400 hover:text-white transition-colors hover:bg-slate-800 rounded-full p-1">
                 <X size={20} />
@@ -316,9 +316,9 @@ const DataManagement: React.FC = () => {
             </div>
 
             <div className="p-5 border-t border-slate-800 bg-slate-950/30 flex justify-end gap-3">
-              <button onClick={() => setIsModalOpen(false)} className="px-4 py-2 text-sm text-slate-400 hover:text-white transition-colors">Cancel</button>
+              <button onClick={() => setIsModalOpen(false)} className="px-4 py-2 text-sm text-slate-400 hover:text-white transition-colors">取消</button>
               <button onClick={handleSave} className="px-6 py-2 bg-teal-600 hover:bg-teal-500 text-white rounded-lg flex items-center shadow-lg shadow-teal-500/20 text-sm font-medium transition-transform active:scale-95">
-                <Save size={16} className="mr-2" /> Save Changes
+                <Save size={16} className="mr-2" /> 保存修改  
               </button>
             </div>
           </div>

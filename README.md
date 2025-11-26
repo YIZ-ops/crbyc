@@ -1,6 +1,14 @@
-**Prerequisites:**  Node.js
+# 前端
+
+**Prerequisites:**  Node.js 20
 `npm install`
 `npm run dev`
+
+# 模型
+
+https://github.com/miemieyanga/PandemicLLM/tree/main
+
+# 模块
 
 核心数据可视化大屏
 
